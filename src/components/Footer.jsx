@@ -60,7 +60,7 @@ export default function Footer() {
             © {new Date().getFullYear()} Muhaiminul Islam. All Rights Reserved.
           </div>
           <div className="font-mono text-[11px] text-slate-500">
-            CUET Department of Petroleum and Mining Engineering
+            Department of Petroleum and Mining Engineering, CUET
           </div>
         </div>
 

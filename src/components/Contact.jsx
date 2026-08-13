@@ -1,10 +1,11 @@
 import React, { useState } from 'react';
 import { motion } from 'framer-motion';
-import { Mail, Phone, Linkedin, MapPin, Copy, Check, Send, Sparkles, MessageSquare } from 'lucide-react';
+import { Mail, Phone, Linkedin, MapPin, Copy, Check, Send, Sparkles, MessageSquare, Twitter, Facebook, Instagram } from 'lucide-react';
 import { portfolioData } from '../data/portfolioData';
 
 export default function Contact() {
   const { personalInfo } = portfolioData;
+  console.log("Contact Component: personalInfo:", personalInfo);
 
   const [copiedEmail, setCopiedEmail] = useState(false);
   const [copiedPhone, setCopiedPhone] = useState(false);
@@ -138,6 +139,63 @@ export default function Contact() {
                       className="text-sm font-semibold text-white hover:text-blue-400 transition-colors truncate block"
                     >
                       {personalInfo.linkedinDisplay}
+                    </a>
+                  </div>
+                </div>
+              </div>
+              {/* Facebook Chip */}
+               <div className="p-4 rounded-xl bg-slate-900/90 border border-slate-800 flex items-center justify-between gap-3">
+                <div className="flex items-center gap-3 overflow-hidden">
+                  <div className="w-10 h-10 rounded-lg bg-blue-600/10 border border-blue-500/30 flex items-center justify-center text-blue-400 shrink-0">
+                    <Facebook className="w-5 h-5" />
+                  </div>
+                  <div className="truncate">
+                    <div className="text-[11px] text-slate-400 font-mono">Facebook Profile</div>
+                    <a 
+                      href={personalInfo.facebook} 
+                      target="_blank" 
+                      rel="noopener noreferrer" 
+                      className="text-sm font-semibold text-white hover:text-blue-400 transition-colors truncate block"
+                    >
+                      {personalInfo.facebookDisplay}
+                    </a>
+                  </div>
+                </div>
+              </div>
+              {/* Instagram Chip */}
+               <div className="p-4 rounded-xl bg-slate-900/90 border border-slate-800 flex items-center justify-between gap-3">
+                <div className="flex items-center gap-3 overflow-hidden">
+                  <div className="w-10 h-10 rounded-lg bg-blue-600/10 border border-blue-500/30 flex items-center justify-center text-blue-400 shrink-0">
+                    <Instagram className="w-5 h-5" />
+                  </div>
+                  <div className="truncate">
+                    <div className="text-[11px] text-slate-400 font-mono">Instagram Profile</div>
+                    <a 
+                      href={personalInfo.instagram} 
+                      target="_blank" 
+                      rel="noopener noreferrer" 
+                      className="text-sm font-semibold text-white hover:text-blue-400 transition-colors truncate block"
+                    >
+                      {personalInfo.instagramDisplay}
+                    </a>
+                  </div>
+                </div>
+              </div>
+              {/* Twitter Chip */}
+              <div className="p-4 rounded-xl bg-slate-900/90 border border-slate-800 flex items-center justify-between gap-3">
+                <div className="flex items-center gap-3 overflow-hidden">
+                  <div className="w-10 h-10 rounded-lg bg-blue-600/10 border border-blue-500/30 flex items-center justify-center text-blue-400 shrink-0">
+                    <Twitter className="w-5 h-5" />
+                  </div>
+                  <div className="truncate">
+                    <div className="text-[11px] text-slate-400 font-mono">Twitter Profile</div>
+                    <a 
+                      href={personalInfo.twitter} 
+                      target="_blank" 
+                      rel="noopener noreferrer" 
+                      className="text-sm font-semibold text-white hover:text-blue-400 transition-colors truncate block"
+                    >
+                      {personalInfo.twitterDisplay}
                     </a>
                   </div>
                 </div>

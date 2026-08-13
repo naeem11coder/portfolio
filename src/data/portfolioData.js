@@ -10,11 +10,17 @@ export const portfolioData = {
     linkedin: "https://linkedin.com/in/muhaiminul-islam-naeem",
     linkedinDisplay: "linkedin.com/in/muhaiminul-islam-naeem",
     github: "https://github.com",
+    facebook:"https://www.facebook.com/m.i.naeemofficial/",
+    facebookDisplay: "facebook.com/m.i.naeemofficial",
+    twitter: "https://x.com/miNaeemofficial",
+    twitterDisplay: "x.com/miNaeemofficial",
+    instagram: "https://www.instagram.com/m.i.naeem/",
+    instagramDisplay: "instagram.com/m.i.naeem/",
     institution: "Chittagong University of Engineering and Technology (CUET)",
     department: "Department of Petroleum and Mining Engineering (PME)",
     cgpa: "3.41 / 4.00",
     degree: "B.Sc. in Petroleum and Mining Engineering",
-    duration: "Mar 2022 – Aug 2026 (Expected)",
+    duration: "Mar 2022 – Aug 2026",
     headshotUrl: "https://i.ibb.co.com/WNgm1tDk/Picsart-26-05-07-11-11-20-068.jpg"
   },
 
