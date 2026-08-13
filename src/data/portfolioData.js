@@ -15,7 +15,7 @@ export const portfolioData = {
     cgpa: "3.41 / 4.00",
     degree: "B.Sc. in Petroleum and Mining Engineering",
     duration: "Mar 2022 – Aug 2026 (Expected)",
-    headshotUrl: "/images/profile_headshot.jpg"
+    headshotUrl: "https://i.ibb.co.com/WNgm1tDk/Picsart-26-05-07-11-11-20-068.jpg"
   },
 
   about: {
